@@ -1,0 +1,23 @@
+{
+  "version": "v2 · exercice fictif",
+  "titre": "Un diagnostic planifié pour les arrêts qui reviennent",
+  "mandat": "Le premier échange permet au responsable de maintenance de décrire le symptôme observé sur son ensacheuse.",
+  "sections": [
+    {
+      "titre": "Quand le redémarrage ne règle rien",
+      "texte": "L'ensacheuse repart, puis le même arrêt revient. La demande de diagnostic commence par cette situation reconnaissable sur la ligne.",
+      "sources": ["brief.md F2, F3 et F4", "perimetre.md P1"]
+    },
+    {
+      "titre": "La machine et le symptôme suivent la demande",
+      "texte": "Le formulaire vérifie le type de machine, écarte les urgences et demande quel symptôme revient après le redémarrage. La fiche de rappel conserve la machine et la réponse.",
+      "sources": ["brief.md F3, F5 et F6", "perimetre.md P1 à P4", "proposition-v2.md"]
+    },
+    {
+      "titre": "Ce que verra la personne qui remplit le formulaire",
+      "texte": "Un schéma de principe situe l'ensacheuse sur la ligne. La demande ouvre un échange avec l'atelier. L'atelier confirme ensuite sa capacité à intervenir.",
+      "sources": ["brief.md F1 et F7", "perimetre.md P4"]
+    }
+  ],
+  "decision": "Validez-vous le périmètre, les règles de tri et les informations transmises au rappel pour que nous préparions le brouillon de campagne ?"
+}

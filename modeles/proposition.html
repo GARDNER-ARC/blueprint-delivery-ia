@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITRE}}</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--papier:#f6f4ef;--encre:#173333;--accent:#086957;--trait:#cad5cd}
+body{margin:0;background:var(--papier);color:var(--encre);font:1.12rem/1.55 system-ui,sans-serif}
+header,main,footer{max-width:55rem;margin:auto;padding:2rem clamp(1rem,4vw,3rem)}
+header{padding-top:clamp(2rem,8vh,6rem);border-bottom:3px solid var(--encre)}
+h1{max-width:19ch;font:600 clamp(2.15rem,6vw,4rem)/1.06 Georgia,serif;margin:.5em 0}
+h2{font:600 clamp(1.45rem,3vw,2rem)/1.2 Georgia,serif;margin:0}
+p{max-width:66ch;overflow-wrap:anywhere}
+section{padding:1.6rem 0;border-bottom:1px solid var(--trait);break-inside:avoid}
+.meta{color:var(--accent);font-size:.9rem;font-weight:700}
+.decision{background:#e1ede4;border-inline-start:4px solid var(--accent);padding:1.25rem 1.5rem;margin-top:2rem}
+figure{margin:1.25rem 0}img{max-width:100%;max-height:31rem;display:block;object-fit:contain}figcaption{font-size:.9rem;margin-top:.4rem;color:var(--accent)}
+footer{font-size:.95rem;padding-top:0}
+@media print{body{background:white;font-size:11pt}header,main,footer{max-width:none;padding:1rem 0}section{padding:.6rem 0}.decision{border:1px solid var(--trait)}}
+</style>
+</head>
+<body>
+<header><div class="meta">Proposition de campagne · {{VERSION}}</div><h1>{{TITRE}}</h1><p>{{MANDAT}}</p></header>
+<main>
+{{SECTIONS}}
+<div class="decision"><h2>La décision à prendre</h2><p>{{DECISION}}</p></div>
+</main>
+<footer><p>Document de revue. Inscrivez la décision et le numéro de version dans la fiche de revue.</p></footer>
+</body></html>

@@ -1,0 +1,32 @@
+{
+  "debut": "machine",
+  "questions": {
+    "machine": {
+      "libelle": "Votre demande concerne-t-elle une ensacheuse ?",
+      "source": "Brief fictif F3, périmètre P1 et P2",
+      "reponses": {"oui": "urgence", "non": "hors-perimetre"}
+    },
+    "urgence": {
+      "libelle": "Un dépannage immédiat est-il nécessaire ?",
+      "source": "Brief fictif F5, périmètre P3",
+      "reponses": {"oui": "urgence-site", "non": "symptome"}
+    },
+    "symptome": {
+      "libelle": "Quel symptôme revient après le redémarrage ?",
+      "source": "Brief fictif F3, F4 et F6",
+      "reponses": {"description fournie": "a-rappeler", "description manquante": "a-completer"}
+    }
+  },
+  "fins": {
+    "a-rappeler": {"compter": true, "suite": "Joindre le type de machine et le symptôme à la fiche de rappel de l’atelier."},
+    "a-completer": {"compter": false, "suite": "Inviter le demandeur à préciser le symptôme pour reprendre le dossier."},
+    "hors-perimetre": {"compter": false, "suite": "Afficher le périmètre de cette campagne et terminer le formulaire."},
+    "urgence-site": {"compter": false, "suite": "Orienter vers la procédure d’urgence du site."}
+  },
+  "cas": [
+    {"nom": "arrêt récurrent décrit", "reponses": ["oui", "non", "description fournie"], "fin": "a-rappeler", "compter": true},
+    {"nom": "symptôme à préciser", "reponses": ["oui", "non", "description manquante"], "fin": "a-completer", "compter": false},
+    {"nom": "autre machine", "reponses": ["non"], "fin": "hors-perimetre", "compter": false},
+    {"nom": "dépannage immédiat", "reponses": ["oui", "oui"], "fin": "urgence-site", "compter": false}
+  ]
+}

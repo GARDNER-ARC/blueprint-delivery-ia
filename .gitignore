@@ -1,0 +1,7 @@
+/travail/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+.claude/settings.local.json
